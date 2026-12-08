@@ -6,3 +6,5 @@ reports
 README.md
 wrangler.toml
 .assetsignore
+seo-audit
+.wrangler

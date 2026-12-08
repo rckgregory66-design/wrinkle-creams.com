@@ -8,45 +8,45 @@ const NAV_HTML = `
       <a href="/" class="logo" aria-label="wrinkle-creams.com home">wrinkle<span>-creams</span>.com</a>
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="/start-here.html">Start Here</a></li>
+          <li><a href="/start-here">Start Here</a></li>
           <li class="nav-dropdown">
-            <a href="/best-wrinkle-creams.html">Wrinkle Creams</a>
+            <a href="/best-wrinkle-creams">Wrinkle Creams</a>
             <ul class="nav-dropdown-menu">
-              <li><a href="/best-wrinkle-creams.html">Best Wrinkle Creams</a></li>
-              <li><a href="/retinol-wrinkle-creams.html">Retinol Creams</a></li>
-              <li><a href="/eye-wrinkle-creams.html">Eye Creams</a></li>
-              <li><a href="/neck-wrinkle-creams.html">Neck Creams</a></li>
-              <li><a href="/wrinkle-creams-over-40.html">Over 40</a></li>
-              <li><a href="/wrinkle-creams-over-50.html">Over 50</a></li>
-              <li><a href="/wrinkle-creams-over-60.html">Over 60</a></li>
+              <li><a href="/best-wrinkle-creams">Best Wrinkle Creams</a></li>
+              <li><a href="/retinol-wrinkle-creams">Retinol Creams</a></li>
+              <li><a href="/eye-wrinkle-creams">Eye Creams</a></li>
+              <li><a href="/neck-wrinkle-creams">Neck Creams</a></li>
+              <li><a href="/wrinkle-creams-over-40">Over 40</a></li>
+              <li><a href="/wrinkle-creams-over-50">Over 50</a></li>
+              <li><a href="/wrinkle-creams-over-60">Over 60</a></li>
             </ul>
           </li>
           <li class="nav-dropdown">
-            <a href="/wrinkle-cream-ingredients.html">Ingredients</a>
+            <a href="/wrinkle-cream-ingredients">Ingredients</a>
             <ul class="nav-dropdown-menu">
-              <li><a href="/wrinkle-cream-ingredients.html">All Ingredients</a></li>
-              <li><a href="/retinol-wrinkle-creams.html">Retinol</a></li>
-              <li><a href="/fine-lines.html">Fine Lines</a></li>
-              <li><a href="/forehead-wrinkles.html">Forehead Wrinkles</a></li>
+              <li><a href="/wrinkle-cream-ingredients">All Ingredients</a></li>
+              <li><a href="/retinol-wrinkle-creams">Retinol</a></li>
+              <li><a href="/fine-lines">Fine Lines</a></li>
+              <li><a href="/forehead-wrinkles">Forehead Wrinkles</a></li>
             </ul>
           </li>
           <li class="nav-dropdown">
-            <a href="/morning-skincare-routine.html">Routines</a>
+            <a href="/morning-skincare-routine">Routines</a>
             <ul class="nav-dropdown-menu">
-              <li><a href="/morning-skincare-routine.html">Morning Routine</a></li>
-              <li><a href="/night-skincare-routine.html">Night Routine</a></li>
-              <li><a href="/wrinkle-prevention-tips.html">Prevention Tips</a></li>
+              <li><a href="/morning-skincare-routine">Morning Routine</a></li>
+              <li><a href="/night-skincare-routine">Night Routine</a></li>
+              <li><a href="/wrinkle-prevention-tips">Prevention Tips</a></li>
             </ul>
           </li>
           <li class="nav-dropdown">
-            <a href="/sensitive-skin-wrinkle-creams.html">Skin Types</a>
+            <a href="/sensitive-skin-wrinkle-creams">Skin Types</a>
             <ul class="nav-dropdown-menu">
-              <li><a href="/sensitive-skin-wrinkle-creams.html">Sensitive Skin</a></li>
-              <li><a href="/dry-skin-wrinkle-creams.html">Dry Skin</a></li>
-              <li><a href="/oily-combination-skin-wrinkle-creams.html">Oily / Combination</a></li>
+              <li><a href="/sensitive-skin-wrinkle-creams">Sensitive Skin</a></li>
+              <li><a href="/dry-skin-wrinkle-creams">Dry Skin</a></li>
+              <li><a href="/oily-combination-skin-wrinkle-creams">Oily / Combination</a></li>
             </ul>
           </li>
-          <li><a href="/compare.html">Compare</a></li>
+          <li><a href="/compare">Compare</a></li>
         </ul>
       </nav>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -56,32 +56,32 @@ const NAV_HTML = `
   </div>
   <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
     <ul>
-      <li><a href="/start-here.html">Start Here</a></li>
+      <li><a href="/start-here">Start Here</a></li>
       <li class="mobile-menu-section">Wrinkle Creams</li>
-      <li><a href="/best-wrinkle-creams.html">Best Wrinkle Creams</a></li>
-      <li><a href="/retinol-wrinkle-creams.html">Retinol Creams</a></li>
-      <li><a href="/eye-wrinkle-creams.html">Eye Creams</a></li>
-      <li><a href="/neck-wrinkle-creams.html">Neck Creams</a></li>
-      <li><a href="/wrinkle-creams-over-40.html">Over 40</a></li>
-      <li><a href="/wrinkle-creams-over-50.html">Over 50</a></li>
-      <li><a href="/wrinkle-creams-over-60.html">Over 60</a></li>
+      <li><a href="/best-wrinkle-creams">Best Wrinkle Creams</a></li>
+      <li><a href="/retinol-wrinkle-creams">Retinol Creams</a></li>
+      <li><a href="/eye-wrinkle-creams">Eye Creams</a></li>
+      <li><a href="/neck-wrinkle-creams">Neck Creams</a></li>
+      <li><a href="/wrinkle-creams-over-40">Over 40</a></li>
+      <li><a href="/wrinkle-creams-over-50">Over 50</a></li>
+      <li><a href="/wrinkle-creams-over-60">Over 60</a></li>
       <li class="mobile-menu-section">Ingredients & Guides</li>
-      <li><a href="/wrinkle-cream-ingredients.html">All Ingredients</a></li>
-      <li><a href="/fine-lines.html">Fine Lines</a></li>
-      <li><a href="/forehead-wrinkles.html">Forehead Wrinkles</a></li>
-      <li><a href="/wrinkle-cream-myths.html">Myths Busted</a></li>
+      <li><a href="/wrinkle-cream-ingredients">All Ingredients</a></li>
+      <li><a href="/fine-lines">Fine Lines</a></li>
+      <li><a href="/forehead-wrinkles">Forehead Wrinkles</a></li>
+      <li><a href="/wrinkle-cream-myths">Myths Busted</a></li>
       <li class="mobile-menu-section">Routines & Skin Types</li>
-      <li><a href="/morning-skincare-routine.html">Morning Routine</a></li>
-      <li><a href="/night-skincare-routine.html">Night Routine</a></li>
-      <li><a href="/wrinkle-prevention-tips.html">Prevention Tips</a></li>
-      <li><a href="/sensitive-skin-wrinkle-creams.html">Sensitive Skin</a></li>
-      <li><a href="/dry-skin-wrinkle-creams.html">Dry Skin</a></li>
-      <li><a href="/oily-combination-skin-wrinkle-creams.html">Oily / Combination</a></li>
+      <li><a href="/morning-skincare-routine">Morning Routine</a></li>
+      <li><a href="/night-skincare-routine">Night Routine</a></li>
+      <li><a href="/wrinkle-prevention-tips">Prevention Tips</a></li>
+      <li><a href="/sensitive-skin-wrinkle-creams">Sensitive Skin</a></li>
+      <li><a href="/dry-skin-wrinkle-creams">Dry Skin</a></li>
+      <li><a href="/oily-combination-skin-wrinkle-creams">Oily / Combination</a></li>
       <li class="mobile-menu-section">About</li>
-      <li><a href="/about.html">About Us</a></li>
-      <li><a href="/editorial-policy.html">Editorial Policy</a></li>
-      <li><a href="/affiliate-disclosure.html">Affiliate Disclosure</a></li>
-      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/editorial-policy">Editorial Policy</a></li>
+      <li><a href="/affiliate-disclosure">Affiliate Disclosure</a></li>
+      <li><a href="/contact">Contact</a></li>
     </ul>
   </div>
 </header>
@@ -111,41 +111,41 @@ const FOOTER_HTML = `
       <div class="footer-col">
         <h5>Guides</h5>
         <ul>
-          <li><a href="/start-here.html">Start Here</a></li>
-          <li><a href="/best-wrinkle-creams.html">Best Wrinkle Creams</a></li>
-          <li><a href="/wrinkle-cream-ingredients.html">Ingredients Guide</a></li>
-          <li><a href="/wrinkle-cream-myths.html">Myths Busted</a></li>
-          <li><a href="/wrinkle-creams-pregnancy.html">Pregnancy &amp; Wrinkle Creams</a></li>
-          <li><a href="/wrinkle-prevention-tips.html">Prevention Tips</a></li>
+          <li><a href="/start-here">Start Here</a></li>
+          <li><a href="/best-wrinkle-creams">Best Wrinkle Creams</a></li>
+          <li><a href="/wrinkle-cream-ingredients">Ingredients Guide</a></li>
+          <li><a href="/wrinkle-cream-myths">Myths Busted</a></li>
+          <li><a href="/wrinkle-creams-pregnancy">Pregnancy &amp; Wrinkle Creams</a></li>
+          <li><a href="/wrinkle-prevention-tips">Prevention Tips</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>By Concern</h5>
         <ul>
-          <li><a href="/fine-lines.html">Fine Lines</a></li>
-          <li><a href="/eye-wrinkle-creams.html">Eye Wrinkles</a></li>
-          <li><a href="/neck-wrinkle-creams.html">Neck Wrinkles</a></li>
-          <li><a href="/forehead-wrinkles.html">Forehead Lines</a></li>
-          <li><a href="/retinol-wrinkle-creams.html">Retinol Creams</a></li>
+          <li><a href="/fine-lines">Fine Lines</a></li>
+          <li><a href="/eye-wrinkle-creams">Eye Wrinkles</a></li>
+          <li><a href="/neck-wrinkle-creams">Neck Wrinkles</a></li>
+          <li><a href="/forehead-wrinkles">Forehead Lines</a></li>
+          <li><a href="/retinol-wrinkle-creams">Retinol Creams</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>About</h5>
         <ul>
-          <li><a href="/about.html">About Us</a></li>
-          <li><a href="/editorial-policy.html">Editorial Policy</a></li>
-          <li><a href="/affiliate-disclosure.html">Affiliate Disclosure</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-          <li><a href="/compare.html">Compare Products</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/editorial-policy">Editorial Policy</a></li>
+          <li><a href="/affiliate-disclosure">Affiliate Disclosure</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/compare">Compare Products</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2024 wrinkle-creams.com. All rights reserved.</span>
       <span>
-        <a href="/affiliate-disclosure.html">Affiliate Disclosure</a> ·
-        <a href="/editorial-policy.html">Editorial Policy</a> ·
-        <a href="/about.html">About</a>
+        <a href="/affiliate-disclosure">Affiliate Disclosure</a> ·
+        <a href="/editorial-policy">Editorial Policy</a> ·
+        <a href="/about">About</a>
       </span>
     </div>
   </div>
