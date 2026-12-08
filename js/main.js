@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <p style="margin-top:1rem;font-size:0.8rem;color:var(--text-mid)">This is general educational guidance only, not medical advice. For personal skin concerns or reactions, speak to a dermatologist or qualified skincare professional.</p>
         </div>
         <div style="margin-top:1rem;display:flex;gap:0.75rem;flex-wrap:wrap">
-          <a href="/wrinkle-cream-ingredients.html" class="btn btn-outline btn-sm">Explore ingredients →</a>
+          <a href="/wrinkle-cream-ingredients" class="btn btn-outline btn-sm">Explore ingredients →</a>
           <button onclick="document.getElementById('wrinkle-finder').querySelectorAll('.quiz-result').forEach(r=>r.classList.remove('visible'));document.getElementById('wrinkle-finder').querySelectorAll('.quiz-step')[0].classList.add('active');" class="btn btn-ghost btn-sm">Start again</button>
         </div>
       `;
