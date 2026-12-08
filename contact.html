@@ -42,7 +42,6 @@
         <div>
           <h2 style="margin-bottom:1.5rem">Send us a message</h2>
 
-          <!-- PLACEHOLDER: Connect this form to your email or form handler (Formspree, Netlify Forms, EmailJS, etc.) -->
           <form class="contact-form" action="#" method="POST" aria-label="Contact form" onsubmit="handleContactSubmit(event)">
             <div class="form-group">
               <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
@@ -68,6 +67,8 @@
               <label for="contact-message">Message <span aria-hidden="true">*</span></label>
               <textarea id="contact-message" name="message" required placeholder="Your message here…"></textarea>
             </div>
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <p id="contact-error" role="alert" style="display:none;color:#b91c1c">Sorry, your message could not be sent. Please try again.</p>
             <button type="submit" class="btn btn-primary">Send message →</button>
             <p class="form-note" style="margin-top:1rem"><!-- PLACEHOLDER: Replace with real GDPR/privacy statement when form is live --> By submitting this form you agree to us using your details to respond to your message. We do not share your information with third parties. See our privacy notice <!-- ADD: link to privacy policy when created -->.</p>
           </form>
@@ -116,11 +117,23 @@
 <script>
 function handleContactSubmit(e) {
   e.preventDefault();
-  // PLACEHOLDER: Replace this with a real form submission handler.
-  // Options: Formspree (https://formspree.io), Netlify Forms, EmailJS, or a custom backend endpoint.
-  // Example Formspree: change <form action="#"> to <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-  document.getElementById('contact-success').style.display = 'block';
-  e.target.style.display = 'none';
+  var form = e.target;
+  var fd = new FormData(form);
+  if (fd.get('botcheck')) return;
+  var btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  document.getElementById('contact-error').style.display = 'none';
+  sendEnquiry('New contact message', {
+    name: fd.get('name'), email: fd.get('email'), topic: fd.get('subject'), message: fd.get('message')
+  }).then(function (ok) {
+    btn.disabled = false;
+    if (ok) {
+      document.getElementById('contact-success').style.display = 'block';
+      form.style.display = 'none';
+    } else {
+      document.getElementById('contact-error').style.display = 'block';
+    }
+  });
 }
 </script>
 <script src="/js/components.js"></script>

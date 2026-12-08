@@ -93,11 +93,11 @@ const FOOTER_HTML = `
     <span class="section-label" style="justify-content:center;display:flex;">Stay informed</span>
     <h2>Skincare advice, straight to your inbox</h2>
     <p>Honest ingredient guides, routine tips, and product updates — no spam, no scare tactics.</p>
-    <form class="newsletter-form" onsubmit="return false;" aria-label="Newsletter signup">
-      <input type="email" placeholder="Your email address" aria-label="Email address" autocomplete="email">
+    <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)" aria-label="Newsletter signup">
+      <input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email">
       <button type="submit" class="btn btn-primary">Subscribe</button>
     </form>
-    <p class="newsletter-note"><!-- PLACEHOLDER: Connect to your email provider (Mailchimp, ConvertKit, etc.) --><br>We respect your privacy. Unsubscribe at any time.</p>
+    <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
   </div>
 </div>
 <footer class="site-footer" role="contentinfo">
@@ -179,3 +179,36 @@ function injectComponents() {
 }
 
 document.addEventListener('DOMContentLoaded', injectComponents);
+
+
+// Sends form submissions by email via Web3Forms (delivered to the site owner's inbox).
+function sendEnquiry(subject, fields) {
+  var payload = {
+    access_key: "0b9b238e-5ee1-4083-ad69-bebca07c985a",
+    subject: subject + " - " + location.hostname,
+    from_name: location.hostname + " website",
+    site: location.hostname,
+    page: location.href
+  };
+  Object.keys(fields).forEach(function (k) { if (fields[k]) payload[k] = String(fields[k]); });
+  return fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(payload)
+  }).then(function (r) { return r.json().then(function (j) { return r.ok && j.success !== false; }); })
+    .catch(function () { return false; });
+}
+
+function handleNewsletterSubmit(e) {
+  e.preventDefault();
+  var form = e.target;
+  var email = form.querySelector('input[type="email"]').value.trim();
+  if (!email) return;
+  var btn = form.querySelector('button');
+  btn.disabled = true;
+  sendEnquiry("Newsletter signup", { email: email }).then(function (ok) {
+    btn.disabled = false;
+    if (ok) form.outerHTML = '<p class="newsletter-note" role="status">Thank you — you are subscribed.</p>';
+    else alert("Sorry, that didn't work. Please try again.");
+  });
+}
